@@ -4,6 +4,15 @@
     <title>Arko</title>
     <!-- Newest first. Written by scripts/make-release.sh in the app's repo; do not edit by hand. -->
     <item>
+      <title>1.0 (454)</title>
+      <pubDate>Fri, 11 Dec 2026 16:29:05 GMT</pubDate>
+      <sparkle:version>454</sparkle:version>
+      <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>If you pull out a card mid-way, Arko now marks it Disconnected and waits until it&#x27;s back, or lets you pick another one.</li><li>When Arko can&#x27;t read a card, it now tells you why (no permission, card disconnected, or card not responding) instead of showing it as empty.</li><li>If macOS blocks Arko from reading a card, a button takes you straight to Privacy Settings.</li><li>A copy is no longer marked complete when Arko could only read part of the card.</li></ul>]]></description>
+      <enclosure url="https://github.com/StijnAa/arko/releases/download/v1.0-454/Arko-1.0-454.dmg" type="application/octet-stream" sparkle:edSignature="ZaW/pgkfgikYKeUXBprnxUB6Tih9n2u1NOdVvcSykJzpQ6lpN/rWgZRRFN03tRXuiAPoYFfnSqmvVoQd6AXtCA==" length="23669605" />
+    </item>
+    <item>
       <title>1.0 (452)</title>
       <pubDate>Thu, 03 Dec 2026 15:11:12 GMT</pubDate>
       <sparkle:version>452</sparkle:version>
